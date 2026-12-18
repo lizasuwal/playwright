@@ -6,12 +6,12 @@ test.beforeEach(async({ page }) => {
 
 test.describe('Valid login test', () =>{
 
-    test.only('Verify login with valid credentials', async ({ page }) => {
+    test('Verify login with valid credentials', async ({ page }) => {
         await page.getByPlaceholder('Email').fill('lizasuwal01@gmail.com');
         await page.getByPlaceholder('Password').fill('12345678');
         await page.getByRole('button', {name: ('Submit')}).click();
         await expect(page).toHaveURL('/contactList');
-        await expect(page.getByRole('heading', {name: 'contact List'})).toBeVisible();
+        await expect(page.getByRole('heading', {name: 'Contact List'})).toBeVisible();
         
     });
 
