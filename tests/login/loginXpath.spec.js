@@ -43,7 +43,7 @@ test.describe('Invalid login tests', () => {
         await expect(page).toHaveURL('/');
     });
 
-    test.only('Verify login with invalid credentials', async({page}) => {
+    test('Verify login with invalid credentials', async({page}) => {
         await page.locator('//input[@id= "email"]').fill('liza@gmail.com');
         await page.locator('//input[@id = "email"]/following::input').fill('19287323');
         await page.locator('//button[@id= "submit"]').click();

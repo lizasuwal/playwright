@@ -92,7 +92,7 @@ test.describe('View Contact', () => {
 
 test.describe('Edit Contact', () => {
 
-    test.only('Verify user can edit existing contact', async ({page}) => {
+    test('Verify user can edit existing contact', async ({page}) => {
 
         // Select existing contact
         await page.getByText('Jake Smith').first().click();

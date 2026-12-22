@@ -75,7 +75,7 @@ test.beforeEach(async({page}) => {
 
 test.describe('Valid login test',() => {
     
-    test.only('Verify login with valid credentials', async({page}) => {
+    test('Verify login with valid credentials', async({page}) => {
         await login.login(testData.validUser.email, testData.validUser.password);
         await expect(login.page).toHaveURL('/contactList');
         await expect(login.contactListHeading).toBeVisible();
