@@ -1,0 +1,15 @@
+
+{
+    "updatedContact": {
+        "firstName": "Jake",
+        "lastName": "Smith",
+        "birthdate": "2002-11-15",
+        "email": "jake@gmail.com",
+        "phone": "9876542388",
+        "street1": "123 Main Street",
+        "city": "Pokhara",
+        "stateProvince": "Gandaki",
+        "postalCode": "33700",
+        "country": "Nepal"
+    }
+}

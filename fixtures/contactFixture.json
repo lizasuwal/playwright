@@ -29,6 +29,19 @@
     "stateProvince": "Bagmati",
     "postalCode": "44600",
     "country": "Nepal"
-}
+    },
+
+    "deleteContact": {
+    "firstName": "David",
+    "lastName": "Brown",
+    "birthdate": "2000-05-20",
+    "email": "david@gmail.com",
+    "phone": "9876542388",
+    "street1": "456 Main Street",
+    "city": "Pokhara",
+    "stateProvince": "Gandaki",
+    "postalCode": "33700",
+    "country": "Nepal"
+    }
 
 }
