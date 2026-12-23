@@ -20,7 +20,7 @@ test.describe('Valid login test', () =>{
 test.describe('Invalid login test', () => {
 
     test('Verify login with invalid email', async ({ page }) => {
-        await page.getByPlaceholder('Email').fill('liza@gmail.com');
+        await page.getByPlaceholder('Email').fill('lizaa@gmail.com');
         await page.getByPlaceholder('Password').fill('12345678');
         await page.getByRole('button',{name: ('Submit')}).click();
         await expect(page.getByText('Incorrect username or password')).toBeVisible();
@@ -36,7 +36,7 @@ test.describe('Invalid login test', () => {
     });
 
     test('Verify login with both invalid email and password', async({page}) => {
-        await page.getByPlaceholder('Email').fill('liza@gmail.com');
+        await page.getByPlaceholder('Email').fill('lizaa@gmail.com');
         await page.getByPlaceholder('Password').fill('12394782');
         await page.getByRole('button', {name: 'Submit'}).click();
         await expect(page.getByText('Incorrect username or password ')).toBeVisible();

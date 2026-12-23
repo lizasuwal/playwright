@@ -20,7 +20,7 @@ test.describe('Valid login test', () => {
 test.describe('Invalid login tests', () => {
 
     test('Verify login with invalid email', async({page}) => {
-        await page.locator('//input[@id="email"]').fill('liza@gmail.com');
+        await page.locator('//input[@id="email"]').fill('lizaa@gmail.com');
         await page.locator('//input[@id="password"]').fill('12345678');
         await page.locator('//button[@id="submit"]').click();
         await expect(page.locator('//*[text()="Incorrect username or password"]')).toBeVisible();
@@ -36,7 +36,7 @@ test.describe('Invalid login tests', () => {
     });
 
     /*test('Verify login with invalid credentials', async({page}) => {
-        await page.locator('//input[@id= "email"]').fill('liza@gmail.com');
+        await page.locator('//input[@id= "email"]').fill('lizaa@gmail.com');
         await page.locator('//input[@id= "password"]').fill('19287323');
         await page.locator('//button[text()= "Submit"]').click();
         await expect(page.locator('//*[text()= "Incorrect username or password"]')).toBeVisible();
@@ -44,14 +44,14 @@ test.describe('Invalid login tests', () => {
     });
 
     test('Verify login with invalid credentials', async({page}) => {
-        await page.locator('//input[@id= "email"]').fill('liza@gmail.com');
+        await page.locator('//input[@id= "email"]').fill('lizaa@gmail.com');
         await page.locator('//input[@id = "email"]/following::input').fill('19287323');
         await page.locator('//button[@id= "submit"]').click();
         await expect(page.locator('//*[text()= "Incorrect username or password"]')).toBeVisible();
         await expect(page).toHaveURL('/');
     });
     test('Verify login with invalid credentials', async({page}) => {
-        await page.locator('//input[@id= "email"]').fill('liza@gmail.com');
+        await page.locator('//input[@id= "email"]').fill('lizaa@gmail.com');
         await page.locator('//button[@id = "submit"]/preceding::input').last().fill('19287323');
         await page.locator('//button[@id= "submit"]').click();
         await expect(page.locator('//*[text()= "Incorrect username or password"]')).toBeVisible();
@@ -59,7 +59,7 @@ test.describe('Invalid login tests', () => {
     });
 
     test('Verify login with invalid credentials', async({page}) => {
-        await page.locator('(//input)[position()=1]').fill('liza@gmail.com');
+        await page.locator('(//input)[position()=1]').fill('lizaa@gmail.com');
         await page.locator('(//input)[position()=2]').fill('84753746');
         await page.locator('(//button)[position()=1]').click();
         await expect(page.locator('//*[text()="Incorrect username or password"]')).toBeVisible();
@@ -67,7 +67,7 @@ test.describe('Invalid login tests', () => {
     });*/
 
     test('Verify login with invalid credentials', async({page}) => {
-        await page.locator('(//input)[1]').fill('liza@gmail.com');
+        await page.locator('(//input)[1]').fill('lizaa@gmail.com');
         await page.locator('(//input)[2]').fill('84753746');
         await page.locator('(//button)[1]').click();
         await expect(page.locator('//*[text()="Incorrect username or password"]')).toBeVisible();
